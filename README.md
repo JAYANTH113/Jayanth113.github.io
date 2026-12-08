@@ -53,10 +53,3 @@ I am a Data Engineer with nearly 4 years of experience architecting scalable, hi
 * **Portfolio:** [https://jayanth113.github.io/]
 * **Email:** [y.jayanth123@gmail.com](mailto:y.jayanth123@gmail.com)
 
----
-
-### 📊 GitHub Stats
-*(Replace `` below with your actual username to activate live stats)*
-
-![Jayanth's GitHub stats](https://vercel.app)
-![Top Langs](https://vercel.app)
