@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayanth Yamini | Azure Data & AI Engineer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+    /* Navigation */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 1.2rem; color: var(--text); }
+    .nav-links { display: flex; gap: 20px; font-size: 0.95rem; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    /* Hero Section */
+    .hero { padding: 80px 0 60px; }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 2.8rem; line-height: 1.2; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.15rem; max-width: 720px; margin-bottom: 28px; }
+    .cta-group { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; text-decoration: none; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--accent); text-decoration: none; }
+
+    /* Sections */
+    section { padding: 50px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.8rem; margin-bottom: 24px; }
+
+    /* Skills Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .tag {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--text);
+    }
+
+    /* Experience & Projects */
+    .item { margin-bottom: 28px; }
+    .item-header { display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 8px; }
+    .item-title { font-weight: 700; font-size: 1.15rem; }
+    .item-meta { color: var(--muted); font-size: 0.9rem; }
+    ul.bullets { margin-left: 20px; color: var(--muted); }
+    ul.bullets li { margin-bottom: 6px; }
+
+    /* Certifications */
+    .cert-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .cert-item {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Jayanth Yamini</div>
+        <div class="nav-links">
+          <a href="#skills">Tech Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <div class="hero">
+      <span class="badge">Azure Data Engineer &bull; MLOps &amp; GenAIOps</span>
+      <h1>Building Scalable Cloud Data Platforms &amp; Lakehouse Pipelines</h1>
+      <p>
+        Data Engineer with 3.10+ years of experience architecting end-to-end ETL/ELT pipelines on Microsoft Azure. 
+        Specialized in PySpark, Databricks, Medallion Architecture, Delta Lake, and bridging data engineering with production AI/MLOps.
+      </p>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">View Data Pipelines</a>
+        <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub Profile</a>
+        <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- Tech Stack -->
+    <section id="skills">
+      <h2>Core Technical Stack</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Cloud &amp; Data Platforms</h3>
+          <p>Enterprise ingestion, orchestration, and unified analytics across Azure and Fabric.</p>
+          <div class="tags">
+            <span class="tag">Azure Databricks</span>
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">Microsoft Fabric</span>
+            <span class="tag">ADLS Gen2</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">Key Vault</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Big Data &amp; Storage</h3>
+          <p>Distributed data processing, ACID lakehouse tables, and performance optimization.</p>
+          <div class="tags">
+            <span class="tag">Apache Spark</span>
+            <span class="tag">PySpark</span>
+            <span class="tag">Spark SQL</span>
+            <span class="tag">Delta Lake</span>
+            <span class="tag">Unity Catalog</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Languages, DevOps &amp; AI</h3>
+          <p>Production scripting, automated deployments, and machine learning operationalization.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">Git</span>
+            <span class="tag">MLOps / GenAIOps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects">
+      <h2>Featured Architecture Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>End-to-End Retail Sales Lakehouse</h3>
+          <p>
+            Automated ingestion of high-volume relational retail data into ADLS Gen2 via parameterized ADF pipelines. 
+            Built modular PySpark notebooks across Bronze, Silver, and Gold layers with SCD Type 1 &amp; Type 2 Delta MERGE logic.
+          </p>
+          <div class="tags">
+            <span class="tag">ADF</span>
+            <span class="tag">Databricks</span>
+            <span class="tag">Delta Lake</span>
+            <span class="tag">SCD Type 2</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Automated Data Quality &amp; Reconciliation Engine</h3>
+          <p>
+            Designed reusable PySpark validation frameworks enforcing schema checks, null/duplicate thresholds, and financial 
+            reconciliation rules before promoting datasets to Gold BI layers.
+          </p>
+          <div class="tags">
+            <span class="tag">PySpark</span>
+            <span class="tag">Data Governance</span>
+            <span class="tag">Spark Tuning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <div class="card item">
+        <div class="item-header">
+          <div class="item-title">Azure Data Engineer &mdash; Tech Mahindra</div>
+          <div class="item-meta">Hyderabad, India &bull; Jan 2023 &ndash; Present</div>
+        </div>
+        <ul class="bullets">
+          <li>Architected scalable batch ETL/ELT pipelines using Azure Data Factory and ADLS Gen2 with dynamic triggers and Key Vault security.</li>
+          <li>Engineered incremental data loading using Delta Lake MERGE operations and PySpark transformations, reducing cluster compute overhead.</li>
+          <li>Awarded the <strong>Three-Time Bravo Award (2024, 2025, 2026)</strong> for consistent pipeline reliability and clean PySpark code delivery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="cert-list">
+        <div class="cert-item"><strong>AI-300:</strong> Microsoft Certified: Machine Learning Operations Engineer Associate</div>
+        <div class="cert-item"><strong>DP-700:</strong> Microsoft Certified: Fabric Data Engineer Associate</div>
+        <div class="cert-item"><strong>AI-102:</strong> Microsoft Certified: Azure AI Engineer Associate</div>
+        <div class="cert-item"><strong>AWS Certified:</strong> Data Engineer &ndash; Associate &amp; AI Practitioner</div>
+        <div class="cert-item"><strong>DP-900 &amp; AZ-900:</strong> Microsoft Azure Data &amp; Cloud Fundamentals</div>
+      </div>
